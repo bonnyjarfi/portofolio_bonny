@@ -7,6 +7,7 @@ import {
   Building2,
   Code2,
   ShieldCheck,
+  GraduationCap,
 } from "lucide-react"
 
 const experiences = [
@@ -41,7 +42,7 @@ const experiences = [
 
     title: "IT Support & Web Developer",
 
-    company: "SMA Keberbakatan Olahraga PB",
+    company: "SMA Keberbakatan Olahraga Papua Barat",
 
     description:
       "IT support sekolah dan pengembangan website serta infrastruktur teknologi sekolah.",
@@ -64,12 +65,16 @@ const experiences = [
 
   {
     year: "2019 - 2023",
-    title: "Bachelor of Informatics",
+
+    title: "S1 Informatika",
+
     company: "Universitas Sebelas Maret (UNS) Surakarta",
+
     description:
-      "Menyelesaikan pendidikan Sarjana Informatika dengan fokus pada Software Engineering, Web Development, Database Systems, dan Information Technology. Lulus tahun 2023.",
-    icon: "🎓",
-  }
+      "Menyelesaikan pendidikan Sarjana Informatika dengan fokus pada Software Engineering, Web Development, Database Systems, Computer Networks, dan Information Technology. Lulus pada tahun 2023.",
+
+    icon: GraduationCap,
+  },
 ]
 
 export default function ExperiencePremium() {
